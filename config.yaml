@@ -1,0 +1,30 @@
+# Personal AI Knowledge Base Configuration
+
+# Storage paths
+paths:
+  documents: ./data/documents
+  vectordb: ./data/vectordb
+
+# Embedding model settings
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  dimension: 384
+
+# Chunking settings
+chunking:
+  chunk_size: 1000
+  chunk_overlap: 200
+
+# RAG settings
+retrieval:
+  top_k: 5  # Number of relevant chunks to retrieve
+  score_threshold: 0.7  # Minimum similarity score
+
+# GitHub settings
+github:
+  # Add your repos here
+  repos: []
+  # You can set GITHUB_TOKEN in .env file
+
+# Web sources
+web_sources: []
